@@ -6,6 +6,8 @@ Free, keyless remote Model Context Protocol (MCP) server and open dataset for co
 - **Official MCP Registry:** `cc.bestaffiliateprograms/directory` ([registry record](https://registry.modelcontextprotocol.io/v0.1/servers/cc.bestaffiliateprograms%2Fdirectory/versions/latest))
 - **Claude Connectors Directory:** [BestAffiliatePrograms.cc on Claude](https://claude.ai/directory/connectors/bestaffiliateprograms-cc-affiliate-programs-by-nic)
 - **Website & Assistant Docs:** [bestaffiliateprograms.cc/assistants](https://bestaffiliateprograms.cc/assistants?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo)
+- **Interactive Finder (Hugging Face Space):** [bestaffiliateprograms/affiliate-program-finder](https://huggingface.co/spaces/bestaffiliateprograms/affiliate-program-finder)
+- **Glama MCP Connector:** [cc.bestaffiliateprograms/directory](https://glama.ai/mcp/connectors/cc.bestaffiliateprograms/directory)
 - **Open Dataset (JSON/CSV, 4,132 programs):** [bestaffiliateprograms.cc/data](https://bestaffiliateprograms.cc/data?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo) | [Hugging Face](https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs)
 - **REST API Docs & OpenAPI Spec:** [bestaffiliateprograms.cc/developers](https://bestaffiliateprograms.cc/developers?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo)
 
