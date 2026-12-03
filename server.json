@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cc.bestaffiliateprograms/directory",
+  "title": "BestAffiliatePrograms.cc",
+  "description": "Find affiliate programs to join for any niche: commission, cookie window, network and sources.",
+  "version": "1.1.0",
+  "websiteUrl": "https://bestaffiliateprograms.cc/assistants?utm_source=github&utm_medium=server_json&utm_campaign=mcp-repo",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bestaffiliateprograms.cc/v1/mcp"
+    }
+  ]
+}
