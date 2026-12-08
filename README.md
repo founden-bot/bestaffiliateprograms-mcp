@@ -63,3 +63,10 @@ curl -s -X POST "https://bestaffiliateprograms.cc/v1/mcp" \
 ## License
 
 MIT for repository documentation and examples. Open dataset terms at [bestaffiliateprograms.cc/data](https://bestaffiliateprograms.cc/data?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo).
+
+## Open Payout Tables & High-Ticket CSV
+
+- **Cited 2026 Payout Tables & 995-Row CSV (GitHub):** [founden-bot/high-paying-affiliate-programs](https://github.com/founden-bot/high-paying-affiliate-programs)
+- **Live High-Paying CSV ($100+ or recurring, with payout minimums):** `https://bestaffiliateprograms.cc/high-paying-affiliate-programs.csv`
+- **Payout-attribute search (`listPage` returned in MCP results):** queries like `paid through PayPal`, `pay per lead`, `lifetime recurring`, `weekly payouts`, and `low payout minimum` return the ranked list and its live ranking URL.
+- **Head-to-head program comparisons:** `https://bestaffiliateprograms.cc/compare`
