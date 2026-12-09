@@ -1,72 +1,50 @@
-# BestAffiliatePrograms.cc MCP Server & Open Dataset
+# BestAffiliatePrograms.cc Remote MCP Server (v1.2.0)
 
-Free, keyless remote Model Context Protocol (MCP) server and open dataset for comparing verified affiliate programs across niches, commission structures, cookie windows, and networks.
+Live, open, unauthenticated remote Model Context Protocol (MCP) server for querying **4,132+ source-verified affiliate programs**, comparing recurring SaaS commission benchmarks, and assembling multi-program monetization stacks by publisher niche.
 
-- **Remote MCP Endpoint (Streamable HTTP):** `https://bestaffiliateprograms.cc/v1/mcp`
-- **Official MCP Registry:** `cc.bestaffiliateprograms/directory` ([registry record](https://registry.modelcontextprotocol.io/v0.1/servers/cc.bestaffiliateprograms%2Fdirectory/versions/latest))
-- **Claude Connectors Directory:** [BestAffiliatePrograms.cc on Claude](https://claude.ai/directory/connectors/bestaffiliateprograms-cc-affiliate-programs-by-nic)
-- **Website & Assistant Docs:** [bestaffiliateprograms.cc/assistants](https://bestaffiliateprograms.cc/assistants?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo)
-- **Interactive Finder (Hugging Face Space):** [bestaffiliateprograms/affiliate-program-finder](https://huggingface.co/spaces/bestaffiliateprograms/affiliate-program-finder)
-- **Glama MCP Connector:** [cc.bestaffiliateprograms/directory](https://glama.ai/mcp/connectors/cc.bestaffiliateprograms/directory)
-- **Open Dataset (JSON/CSV, 4,132 programs):** [bestaffiliateprograms.cc/data](https://bestaffiliateprograms.cc/data?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo) | [Hugging Face](https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs)
-- **REST API Docs & OpenAPI Spec:** [bestaffiliateprograms.cc/developers](https://bestaffiliateprograms.cc/developers?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo)
+- **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://bestaffiliateprograms.cc/api/mcp` (alias: `https://bestaffiliateprograms.cc/v1/mcp`)
+- **Discovery Manifest:** `https://bestaffiliateprograms.cc/.well-known/mcp.json`
+- **Authentication:** None required (free, open, read-only public API)
+- **Web Tools:**
+  - [Niche Affiliate Stack Builder](https://bestaffiliateprograms.cc/stack-builder)
+  - [Recurring Affiliate Commission Calculator](https://bestaffiliateprograms.cc/recurring-affiliate-calculator)
+  - [Open 2027 Commission Dataset (17 Cited Tables)](https://github.com/founden-bot/high-paying-affiliate-programs)
+  - [Hugging Face Dataset Mirror](https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs)
 
-## Why This Exists
+## Available MCP Tools (7)
 
-Most "best affiliate programs" blog posts repeat outdated percentages without checking whether a program still pays recurring commissions, dropped its cookie window, or shut down. BestAffiliatePrograms.cc tracks 6,500+ affiliate programs (with 4,132 published in the open dataset), verified against each brand's own affiliate terms and ranked by modelled value per referral.
-
-## Available MCP Tools (v1.1.0)
-
-No API key or sign-up required.
-
-| Tool | What it does |
-|------|--------------|
-| `search_affiliate_programs` | Search and filter programs by plain-language niche/goal (`q`), `category`, `network`, `recurring` flag, `confidence`, `min_value`, and `sort` (`value`, `name`, `cookie`). |
-| `get_affiliate_program` | Fetch full published terms for a program by slug (commission rate, cookie window, payout structure, requirements, source links, verification date, modelled value). |
-| `list_categories` | List all directory categories and program counts. |
-| `list_networks` | List affiliate networks (Impact, CJ, Awin, Dub, PartnerStack, Travelpayouts, FirstPromoter, Rewardful, In-house, and more) with program counts. |
-| `get_directory_stats` | Return headline coverage stats (total programs, verified count, recurring count, categories, networks). |
+| Tool | Description |
+| --- | --- |
+| `search_affiliate_programs` | Filter 4,132+ verified affiliate programs by keyword, category, recurring commission, minimum percentage, cookie window, and affiliate network. |
+| `get_program_details` | Retrieve verified commission structure, cookie duration, payout frequency, tracking network, and official directory URL for a program slug. |
+| `compare_affiliate_programs` | Side-by-side comparison of 2 to 5 affiliate programs on commission rate, recurring vs one-time model, cookie duration, and payout terms. |
+| `list_affiliate_categories` | List all directory categories with program counts, recurring share, and direct category URLs. |
+| `get_directory_stats` | Return total verified programs, recurring program count, top categories, and open dataset links. |
+| `build_affiliate_stack` | Assemble a diversified 4-6 program monetization stack for any publisher niche (e.g., AI creators, SaaS bloggers, hosting reviewers, fintech educators) with projected monthly recurring earnings. |
+| `get_commission_benchmarks` | Return category-level 2027 commission medians, recurring percentages, cookie duration medians, and top-paying verified examples. |
 
 ## Quick Connect
 
-### Claude (Web & Desktop)
-Install directly from the [Claude Connectors Directory](https://claude.ai/directory/connectors/bestaffiliateprograms-cc-affiliate-programs-by-nic) (no sign-in required).
-
-### Cursor / Windsurf / Generic Streamable HTTP MCP Client
+### Claude Desktop / Cursor / Windsurf / VS Code
 
 ```json
 {
   "mcpServers": {
     "bestaffiliateprograms": {
-      "url": "https://bestaffiliateprograms.cc/v1/mcp"
+      "url": "https://bestaffiliateprograms.cc/api/mcp"
     }
   }
 }
 ```
 
-### Test with curl
+### Direct JSON-RPC Test
 
 ```bash
-curl -s -X POST "https://bestaffiliateprograms.cc/v1/mcp" \
+curl -s -X POST https://bestaffiliateprograms.cc/api/mcp \
   -H "Content-Type: application/json" \
-  -H "Accept: application/json, text/event-stream" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_affiliate_programs","arguments":{"q":"ai tools","recurring":true,"limit":5}}}'
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 ```
-
-## Popular Verified Rankings
-
-- [AI Affiliate Programs With Recurring Commission](https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/recurring-ai?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo)
-- [Two-Tier & Partner-Recruitment Affiliate Programs](https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/two-tier?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo)
-- [Highest-Paying Affiliate Programs](https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/highest-paying?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo)
-- [All Affiliate Networks Compared](https://bestaffiliateprograms.cc/networks?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo)
 
 ## License
 
-MIT for repository documentation and examples. Open dataset terms at [bestaffiliateprograms.cc/data](https://bestaffiliateprograms.cc/data?utm_source=github&utm_medium=readme&utm_campaign=mcp-repo).
-
-## Open Payout Tables & High-Ticket CSV
-
-- **Cited 2026 Payout Tables & 995-Row CSV (GitHub):** [founden-bot/high-paying-affiliate-programs](https://github.com/founden-bot/high-paying-affiliate-programs)
-- **Live High-Paying CSV ($100+ or recurring, with payout minimums):** `https://bestaffiliateprograms.cc/high-paying-affiliate-programs.csv`
-- **Payout-attribute search (`listPage` returned in MCP results):** queries like `paid through PayPal`, `pay per lead`, `lifetime recurring`, `weekly payouts`, and `low payout minimum` return the ranked list and its live ranking URL.
-- **Head-to-head program comparisons:** `https://bestaffiliateprograms.cc/compare`
+Data and schema documentation are published under CC BY 4.0 by [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc).
