@@ -48,3 +48,9 @@ curl -s -X POST https://bestaffiliateprograms.cc/v1/mcp \
 ## License
 
 Data and schema documentation are published under CC BY 4.0 by [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc).
+
+### New in v1.3.0
+
+- **`calculate_affiliate_commission_ltv`**: Project 12-month compounding recurring affiliate LTV from `monthly_traffic`, `niche`, `ctr_pct`, `conv_pct`, and `monthly_churn` across 33 active high-CPA programs (interactive web UI at https://bestaffiliateprograms.cc/tools/commission-calculator).
+- **10 High-Ticket Category Hubs**: https://bestaffiliateprograms.cc/best
+- **Full LLM Reference**: https://bestaffiliateprograms.cc/llms-full.txt
