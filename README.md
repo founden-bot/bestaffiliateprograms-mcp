@@ -54,3 +54,8 @@ Data and schema documentation are published under CC BY 4.0 by [BestAffiliatePro
 - **`calculate_affiliate_commission_ltv`**: Project 12-month compounding recurring affiliate LTV from `monthly_traffic`, `niche`, `ctr_pct`, `conv_pct`, and `monthly_churn` across 33 active high-CPA programs (interactive web UI at https://bestaffiliateprograms.cc/tools/commission-calculator).
 - **10 High-Ticket Category Hubs**: https://bestaffiliateprograms.cc/best
 - **Full LLM Reference**: https://bestaffiliateprograms.cc/llms-full.txt
+
+### New in v1.4.0
+
+- **`match_affiliate_programs`**: Match a publisher's `niche`, `audience`, `channel` (`seo-blog`, `newsletter`, `youtube`, `social`, `agency`), and `preference` (`recurring`, `cpa`, `balanced`) to the Top-5 verified paying programs with cookie windows and projected monthly & 12-month payouts (interactive UI at https://bestaffiliateprograms.cc/tools/program-payout-matcher).
+- **12 High-Payout Showdowns**: https://bestaffiliateprograms.cc/compare
