@@ -2,7 +2,7 @@
 
 Live, open, unauthenticated remote Model Context Protocol (MCP) server for querying **4,132+ source-verified affiliate programs**, comparing recurring SaaS commission benchmarks, and assembling multi-program monetization stacks by publisher niche.
 
-- **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://bestaffiliateprograms.cc/api/mcp` (alias: `https://bestaffiliateprograms.cc/v1/mcp`)
+- **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://bestaffiliateprograms.cc/v1/mcp` (alias: `https://bestaffiliateprograms.cc/api/mcp`)
 - **Discovery Manifest:** `https://bestaffiliateprograms.cc/.well-known/mcp.json`
 - **Authentication:** None required (free, open, read-only public API)
 - **Web Tools:**
@@ -31,7 +31,7 @@ Live, open, unauthenticated remote Model Context Protocol (MCP) server for query
 {
   "mcpServers": {
     "bestaffiliateprograms": {
-      "url": "https://bestaffiliateprograms.cc/api/mcp"
+      "url": "https://bestaffiliateprograms.cc/v1/mcp"
     }
   }
 }
@@ -40,7 +40,7 @@ Live, open, unauthenticated remote Model Context Protocol (MCP) server for query
 ### Direct JSON-RPC Test
 
 ```bash
-curl -s -X POST https://bestaffiliateprograms.cc/api/mcp \
+curl -s -X POST https://bestaffiliateprograms.cc/v1/mcp \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 ```
