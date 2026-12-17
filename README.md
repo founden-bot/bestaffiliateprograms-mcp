@@ -1,5 +1,7 @@
 # BestAffiliatePrograms.cc Remote MCP Server (v1.2.0)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-founden-bot-bestaffiliateprograms-mcp-0d2ad2f2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-founden-bot-bestaffiliateprograms-mcp-0d2ad2f2)
+
 Live, open, unauthenticated remote Model Context Protocol (MCP) server for querying **4,132+ source-verified affiliate programs**, comparing recurring SaaS commission benchmarks, and assembling multi-program monetization stacks by publisher niche.
 
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://bestaffiliateprograms.cc/v1/mcp` (alias: `https://bestaffiliateprograms.cc/api/mcp`)
