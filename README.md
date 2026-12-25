@@ -59,3 +59,9 @@ Data and schema documentation are published under CC BY 4.0 by [BestAffiliatePro
 
 - **`match_affiliate_programs`**: Match a publisher's `niche`, `audience`, `channel` (`seo-blog`, `newsletter`, `youtube`, `social`, `agency`), and `preference` (`recurring`, `cpa`, `balanced`) to the Top-5 verified paying programs with cookie windows and projected monthly & 12-month payouts (interactive UI at https://bestaffiliateprograms.cc/tools/program-payout-matcher).
 - **12 High-Payout Showdowns**: https://bestaffiliateprograms.cc/compare
+
+## 2027 Creator Stacks & Q1 SaaS/Fintech Recruiting
+
+- **8-Niche 2027 Stack Builder (`build_affiliate_stack`):** Now includes `youtube-video` (OpusClip, Vizard AI, Sellfy, Teachable, Dub), upgraded `email-newsletters` (beehiiv, Systeme.io, ActiveCampaign, AWeber, Dub), `hosting` (Kinsta, Hostinger, Pressable, Elementor), and `finance` B2B/fintech SaaS (Deel, Rippling, Joiin, FreshBooks, CoinLedger). Interactive planner: https://bestaffiliateprograms.cc/stack-builder?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_creator_stack
+- **2027 Creator Monetization Stack Guide:** https://bestaffiliateprograms.cc/blog/creator-monetization-stack-2027?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_creator_stack
+- **Q1 2027 SaaS & Fintech Affiliate Managers:** Self-serve Stripe click packs ($25 / $50 / $100, no account required, priority placement ahead of free-credit cards): https://bestaffiliateprograms.cc/advertise?utm_source=github&utm_medium=mcp-repo&utm_campaign=q1_2027_sponsor#packs
