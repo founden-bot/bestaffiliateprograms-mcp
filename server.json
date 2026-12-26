@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cc.bestaffiliateprograms/directory",
   "title": "BestAffiliatePrograms.cc",
-  "description": "Compare 6,863 affiliate programs, 2027 SaaS/B2B recurring rates, LTV models, and Top-5 stacks.",
-  "version": "1.4.0",
+  "description": "Find affiliate programs to join, or publishers who could promote your own product. Free, no key.",
+  "version": "1.6.0",
   "websiteUrl": "https://bestaffiliateprograms.cc/assistants?utm_source=mcp_registry&utm_medium=listing&utm_campaign=directory",
   "repository": {
     "url": "https://github.com/founden-bot/bestaffiliateprograms-mcp",
