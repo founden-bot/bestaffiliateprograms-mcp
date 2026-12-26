@@ -86,3 +86,11 @@ Creator blogs, newsletters, and developer docs can embed our live interactive Sa
 - **2027 Payout Terms (388 source-quoted pages, CSV/JSON):** https://bestaffiliateprograms.cc/affiliate-payout-terms (`=IMPORTDATA("https://bestaffiliateprograms.cc/affiliate-payout-terms.csv")`)
 - **Permanent Archival Dataset DOI (CERN Zenodo, CC-BY-4.0):** https://zenodo.org/records/25646042 (`10.5281/zenodo.25646042`)
 - **Postman Public API Network Workspace:** https://www.postman.com/bestaffiliateprograms-1174680/bestaffiliateprograms-cc-affiliate-programs-api-mcp
+
+## Q1 2027 Highest-EPC Direct-Pay Programs
+
+Verified 2027 direct-pay commissions and cookie windows from BestAffiliatePrograms.cc (6,863 programs):
+
+- **B2B SaaS & HR:** [Rippling ($600 SQL + $1,000 deal)](https://bestaffiliateprograms.cc/programs/rippling), [Deel ($500 SQL + $1,000 paid)](https://bestaffiliateprograms.cc/programs/deel), [FreshBooks ($10/trial + $200/plan)](https://bestaffiliateprograms.cc/programs/freshbooks), [SE Ranking (30% lifetime)](https://bestaffiliateprograms.cc/programs/se-ranking) ([full B2B SaaS hub](https://bestaffiliateprograms.cc/best/recurring-b2b-saas))
+- **Newsletters & Email:** [Systeme.io (60% lifetime)](https://bestaffiliateprograms.cc/programs/systeme-io), [beehiiv (50% to 60% for 12m)](https://bestaffiliateprograms.cc/programs/beehiiv), [Kit (50% for 12m)](https://bestaffiliateprograms.cc/programs/convertkit), [ActiveCampaign (30% for 12m)](https://bestaffiliateprograms.cc/programs/activecampaign) ([full Email hub](https://bestaffiliateprograms.cc/best/email-marketing))
+- **Hosting & Security:** [Kinsta (up to $500 + 10% lifetime)](https://bestaffiliateprograms.cc/programs/kinsta), [Elementor (45% to 55%)](https://bestaffiliateprograms.cc/programs/elementor), [Hostinger (40%+)](https://bestaffiliateprograms.cc/programs/hostinger), [1Password (25% Yr 1)](https://bestaffiliateprograms.cc/programs/1password), [Proton VPN (40% incl. renewals)](https://bestaffiliateprograms.cc/programs/proton-vpn) ([Web Hosting hub](https://bestaffiliateprograms.cc/best/web-hosting-cpa))
