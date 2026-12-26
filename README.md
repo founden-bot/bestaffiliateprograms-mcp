@@ -63,3 +63,16 @@ curl -s -X POST https://bestaffiliateprograms.cc/v1/mcp \
 ## License
 
 Data and schema documentation are published under CC BY 4.0 by [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc).
+
+## Free Embeddable Interactive Niche Affiliate Earnings & Commission Comparator Widget
+
+Creator blogs, newsletters, and developer docs can embed our live interactive SaaS, AI tools, Web Hosting, and Finance earnings comparator free with zero API key:
+
+- **Interactive Builder & Live Configurator:** https://bestaffiliateprograms.cc/widgets/commission-comparator
+- **2-Line Auto-Resizing Blog Embed:**
+  ```html
+  <div data-bap-widget="commission-comparator" data-niche="saas" data-traffic="25000"></div>
+  <script async src="https://bestaffiliateprograms.cc/embed/widget.js"></script>
+  ```
+- **Live SVG Summary Cards (GitHub READMEs & Newsletters):** `https://bestaffiliateprograms.cc/embed/card/{saas|ai-tools|hosting|finance}.svg`
+- **Keyless CORS JSON API:** `https://bestaffiliateprograms.cc/api/widgets/commission-comparator?niche=saas&traffic=25000`
