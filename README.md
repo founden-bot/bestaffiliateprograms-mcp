@@ -1,6 +1,6 @@
-# BestAffiliatePrograms.cc Remote MCP Server (v1.4.0)
+# BestAffiliatePrograms.cc Remote MCP Server (v1.6.0)
 
-Live, open, unauthenticated remote Model Context Protocol (MCP) server for querying **6,860+ source-verified affiliate programs**, comparing recurring SaaS commission benchmarks, projecting 12-month affiliate LTV, and assembling multi-program monetization stacks by publisher niche.
+Live, open, unauthenticated remote Model Context Protocol (MCP) server with two sides. For publishers and creators: query **4,300+ affiliate programs**, 3,400+ of them confirmed on the program's own page, compare recurring SaaS commission benchmarks, project 12-month affiliate earnings and build a stack of programs for a niche. For anyone with a product to sell: find **publishers who could promote it**, with the page that shows the fit, a public way to reach them where there is one, and a first line for your email.
 
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://bestaffiliateprograms.cc/v1/mcp` (alias: `https://bestaffiliateprograms.cc/api/mcp`)
 - **Discovery Manifest:** `https://bestaffiliateprograms.cc/.well-known/mcp.json`
@@ -15,15 +15,16 @@ Live, open, unauthenticated remote Model Context Protocol (MCP) server for query
   - [Open 2027 Commission Dataset (17 Cited Tables)](https://github.com/founden-bot/high-paying-affiliate-programs)
   - [Hugging Face Dataset Mirror](https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs)
 
-## Available MCP Tools (9)
+## Available MCP Tools (10)
 
 | Tool | Description |
 | --- | --- |
-| `search_affiliate_programs` | Filter 6,860+ verified affiliate programs by keyword, category, recurring commission, minimum percentage, cookie window, and affiliate network. |
-| `get_affiliate_program` | Retrieve verified commission structure, cookie duration, payout frequency, tracking network, and official directory URL for a program slug. |
+| `find_publishers` | Find publishers, newsletters, podcasts and channels that already write for your customers and could promote your product. Give a name and website, or the slug of a listed program. Three come free. For the others it found, the answer gives the count, the price and a page. No affiliate program is needed to ask. |
+| `search_affiliate_programs` | Filter 4,300+ affiliate programs by keyword, category, recurring commission, minimum percentage, cookie window, and affiliate network. |
+| `get_affiliate_program` | Retrieve commission structure and whether it was confirmed on the program's own page, cookie duration, payout frequency, tracking network, and official directory URL for a program slug. |
 | `list_categories` | List all 20 directory categories with program counts, recurring share, and direct category URLs. |
 | `list_networks` | List affiliate networks and tracking platforms indexed in the directory with program counts. |
-| `get_directory_stats` | Return total verified programs, recurring program count, top categories, and open dataset links. |
+| `get_directory_stats` | Return how many programs are covered and how many are confirmed on their own page, recurring program count, top categories, and open dataset links. |
 | `build_affiliate_stack` | Assemble a diversified 4-6 program monetization stack for any publisher niche (AI creators, newsletters, YouTube, SaaS bloggers, hosting reviewers, fintech educators) with projected monthly recurring earnings. |
 | `get_commission_benchmarks` | Return category-level 2027 commission medians, recurring percentages, cookie duration medians, and top-paying verified examples. |
 | `calculate_affiliate_commission_ltv` | Project 12-month compounding recurring affiliate LTV from traffic, niche, CTR, conversion rate, and churn across 44+ high-CPA and recurring programs. |
@@ -42,6 +43,16 @@ Live, open, unauthenticated remote Model Context Protocol (MCP) server for query
   }
 }
 ```
+
+### Ask for publishers
+
+```bash
+curl -s -X POST https://bestaffiliateprograms.cc/v1/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"find_publishers","arguments":{"name":"Your product","website":"https://yourproduct.com"}}}'
+```
+
+A new search reads the web for one to two minutes. If the call times out, send the same one again: what was found is kept.
 
 ### Direct JSON-RPC Test
 
@@ -89,7 +100,7 @@ Creator blogs, newsletters, and developer docs can embed our live interactive Sa
 
 ## Q1 2027 Highest-EPC Direct-Pay Programs
 
-Verified 2027 direct-pay commissions and cookie windows from BestAffiliatePrograms.cc (6,863 programs):
+Verified 2027 direct-pay commissions and cookie windows from BestAffiliatePrograms.cc (6,600+ programs):
 
 - **B2B SaaS & HR:** [Rippling ($600 SQL + $1,000 deal)](https://bestaffiliateprograms.cc/programs/rippling), [Deel ($500 SQL + $1,000 paid)](https://bestaffiliateprograms.cc/programs/deel), [FreshBooks ($10/trial + $200/plan)](https://bestaffiliateprograms.cc/programs/freshbooks), [SE Ranking (30% lifetime)](https://bestaffiliateprograms.cc/programs/se-ranking) ([full B2B SaaS hub](https://bestaffiliateprograms.cc/best/recurring-b2b-saas))
 - **Newsletters & Email:** [Systeme.io (60% lifetime)](https://bestaffiliateprograms.cc/programs/systeme-io), [beehiiv (50% to 60% for 12m)](https://bestaffiliateprograms.cc/programs/beehiiv), [Kit (50% for 12m)](https://bestaffiliateprograms.cc/programs/convertkit), [ActiveCampaign (30% for 12m)](https://bestaffiliateprograms.cc/programs/activecampaign) ([full Email hub](https://bestaffiliateprograms.cc/best/email-marketing))
