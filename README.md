@@ -76,3 +76,13 @@ Creator blogs, newsletters, and developer docs can embed our live interactive Sa
   ```
 - **Live SVG Summary Cards (GitHub READMEs & Newsletters):** `https://bestaffiliateprograms.cc/embed/card/{saas|ai-tools|hosting|finance}.svg`
 - **Keyless CORS JSON API:** `https://bestaffiliateprograms.cc/api/widgets/commission-comparator?niche=saas&traffic=25000`
+
+## Embeddable 2027 Widget, Colab EPC Notebook & Open Datasets
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/high-paying-affiliate-programs/blob/main/notebooks/2027-affiliate-epc-calculator.ipynb) [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/founden-bot/affiliate-earnings-widget/tree/main/demo-stackblitz)
+
+- **Free Embeddable Affiliate Earnings Comparator Widget:** https://bestaffiliateprograms.cc/widgets/commission-comparator (`founden-bot/affiliate-earnings-widget` v1.1.0, zero-JS newsletter SVG cards + auto-resizing `widget.js`)
+- **Interactive 12-Month Recurring EPC Calculator:** https://bestaffiliateprograms.cc/recurring-affiliate-calculator
+- **2027 Payout Terms (388 source-quoted pages, CSV/JSON):** https://bestaffiliateprograms.cc/affiliate-payout-terms (`=IMPORTDATA("https://bestaffiliateprograms.cc/affiliate-payout-terms.csv")`)
+- **Permanent Archival Dataset DOI (CERN Zenodo, CC-BY-4.0):** https://zenodo.org/records/25646042 (`10.5281/zenodo.25646042`)
+- **Postman Public API Network Workspace:** https://www.postman.com/bestaffiliateprograms-1174680/bestaffiliateprograms-cc-affiliate-programs-api-mcp
