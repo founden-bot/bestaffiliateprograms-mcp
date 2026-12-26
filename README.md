@@ -7,6 +7,8 @@ Live, open, unauthenticated remote Model Context Protocol (MCP) server with two 
 - **Full LLM Reference:** `https://bestaffiliateprograms.cc/llms-full.txt`
 - **Authentication:** None required (free, open, read-only public API)
 - **Web Tools:**
+  - [Competitor-Mention & Publisher Finder for SaaS/DTC Owners](https://bestaffiliateprograms.cc/tools/competitor-mentions) (first 3 free, $2/publisher one-time)
+  - [Sponsor Your Affiliate Program (10 Free Join Clicks)](https://bestaffiliateprograms.cc/advertise)
   - [Niche Affiliate Stack Builder](https://bestaffiliateprograms.cc/stack-builder)
   - [Affiliate Commission & 12-Month LTV Calculator](https://bestaffiliateprograms.cc/tools/commission-calculator)
   - [Program Payout Matcher (by Niche & Channel)](https://bestaffiliateprograms.cc/tools/program-payout-matcher)
