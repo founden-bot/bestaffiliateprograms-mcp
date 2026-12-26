@@ -28,7 +28,8 @@ Add this entry to your Cline MCP settings (`cline_mcp_settings.json`):
 ## Verification
 
 After adding the server, test with:
-- `get_directory_stats` (returns live count of 6,500+ programs, categories, and networks)
+- `find_publishers` with `{"name": "Your product", "website": "https://yourproduct.com"}` (three publishers who could promote it; a new search takes one to two minutes)
+- `get_directory_stats` (returns the live count of programs, categories, and networks)
 - `search_affiliate_programs` with `{"q": "ai tools", "recurring": true, "limit": 5}`
 
 ## Q1 2027 Direct-Pay High-EPC Benchmark Pack (28 Audited Programs)
