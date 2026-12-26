@@ -1,22 +1,23 @@
 ---
 name: bestaffiliateprograms-2027-research
-description: Query live 2027 affiliate program commission rates, recurring SaaS/B2B payouts, cookie windows, 12-month LTV projections, and Top-5 niche monetization stacks from BestAffiliatePrograms.cc over keyless MCP or open JSON feeds.
+description: Query live 2027 affiliate program commission rates, recurring SaaS/B2B payouts, cookie windows, 12-month LTV projections, and Top-5 niche monetization stacks from BestAffiliatePrograms.cc over keyless MCP or open JSON feeds. Also finds publishers who could promote a user's own product.
 ---
 
 # BestAffiliatePrograms.cc 2027 Affiliate Research Skill
 
-Use this skill whenever a user asks which affiliate programs to join for Q1 2027, compares recurring B2B SaaS / AI / hosting / fintech / creator-tool commissions, models 12-month recurring affiliate LTV, or builds a monetization stack for a blog, newsletter, YouTube channel, or SaaS directory.
+Use this skill whenever a user asks which affiliate programs to join for Q1 2027, compares recurring B2B SaaS / AI / hosting / fintech / creator-tool commissions, models 12-month recurring affiliate LTV, or builds a monetization stack for a blog, newsletter, YouTube channel, or SaaS directory. Use it too when someone asks who could promote their own product, how to find affiliates, or which comparison articles leave their product out.
 
 ## Live Keyless MCP Server (Preferred)
 
 Connect directly via Streamable HTTP (zero API key required):
 
 - **Endpoint:** `https://bestaffiliateprograms.cc/v1/mcp` (alias: `https://bestaffiliateprograms.cc/api/mcp`)
-- **Official MCP Registry ID:** `cc.bestaffiliateprograms/directory` (v1.4.0)
+- **Official MCP Registry ID:** `cc.bestaffiliateprograms/directory` (v1.6.0)
 - **Discovery Manifest:** `https://bestaffiliateprograms.cc/.well-known/mcp.json`
 
-### Available Read-Only MCP Tools (9)
+### Available Read-Only MCP Tools (10)
 
+0. `find_publishers`: For someone with a product to sell. Give `name` and `website` (or the `slug` of a listed program) and get three publishers whose readers would buy it: the page that shows the fit, a public way to reach them where there is one, and a first line for the email. A new search takes one to two minutes; the same request again answers at once.
 1. `search_affiliate_programs`: Search by niche/query (`q`), `category`, `network`, `recurring` (boolean), `confidence` (`confirmed` | `network`), and `min_value`.
 2. `get_affiliate_program`: Fetch full source-verified terms, cookie window, payout rules, and live directory URL for a single program `slug`.
 3. `build_affiliate_stack`: Build a curated 4-to-5 program 2027 recurring monetization stack for `niche` (`email-newsletters`, `youtube-video`, `ai-tools`, `hosting`, `seo-content`, `affiliate-software`, `ecommerce`, `finance`).
