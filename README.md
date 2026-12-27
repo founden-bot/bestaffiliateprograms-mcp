@@ -1,5 +1,7 @@
 # BestAffiliatePrograms.cc Remote MCP Server (v1.6.0)
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/founden-bot/bestaffiliateprograms-mcp)
+
 Live, open, unauthenticated remote Model Context Protocol (MCP) server with two sides. For publishers and creators: query **4,300+ affiliate programs**, 3,400+ of them confirmed on the program's own page, compare recurring SaaS commission benchmarks, project 12-month affiliate earnings and build a stack of programs for a niche. For anyone with a product to sell: find **publishers who could promote it**, with the page that shows the fit, a public way to reach them where there is one, and a first line for your email.
 
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://bestaffiliateprograms.cc/v1/mcp` (alias: `https://bestaffiliateprograms.cc/api/mcp`)
