@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bestaffiliateprograms": {
+      "type": "http",
+      "url": "https://bestaffiliateprograms.cc/v1/mcp/cursor"
+    }
+  }
+}
