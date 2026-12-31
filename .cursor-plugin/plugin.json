@@ -1,0 +1,27 @@
+{
+  "name": "bestaffiliateprograms",
+  "displayName": "BestAffiliatePrograms.cc",
+  "version": "1.6.1",
+  "description": "Compare 6,800+ affiliate programs by verified commission rate, recurring payouts, cookie window, network, and 12-month LTV projections over a free, keyless Streamable HTTP MCP server.",
+  "author": {
+    "name": "O-mega Enterprise, Inc.",
+    "email": "hello@bestaffiliateprograms.cc"
+  },
+  "homepage": "https://bestaffiliateprograms.cc/assistants",
+  "repository": "https://github.com/founden-bot/bestaffiliateprograms-mcp",
+  "license": "MIT",
+  "keywords": [
+    "affiliate-programs",
+    "affiliate-marketing",
+    "saas-affiliate",
+    "recurring-commissions",
+    "creator-monetization",
+    "commission-benchmarks",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
