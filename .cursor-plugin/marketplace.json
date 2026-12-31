@@ -1,0 +1,17 @@
+{
+  "name": "bestaffiliateprograms",
+  "owner": {
+    "name": "O-mega Enterprise, Inc.",
+    "email": "hello@bestaffiliateprograms.cc"
+  },
+  "metadata": {
+    "description": "BestAffiliatePrograms.cc: compare verified affiliate program commissions, recurring SaaS payouts, cookie windows, and 12-month LTV models."
+  },
+  "plugins": [
+    {
+      "name": "bestaffiliateprograms",
+      "source": "./",
+      "description": "Compare 6,800+ affiliate programs by verified commission rate, recurring payouts, cookie window, network, and 12-month LTV projections via a free, keyless remote MCP server."
+    }
+  ]
+}
