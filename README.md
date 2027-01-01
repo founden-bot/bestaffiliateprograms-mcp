@@ -19,6 +19,13 @@ Live, open, unauthenticated remote Model Context Protocol (MCP) server with two 
   - [Open 2027 Commission Dataset (17 Cited Tables)](https://github.com/founden-bot/high-paying-affiliate-programs)
   - [Hugging Face Dataset Mirror](https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs)
 
+## Interactive Affiliate Earnings Estimator (104 Verified Programs)
+
+Compare realistic 12-month payout per 1,000 clicks (modeling 2% click-to-paid conversion, 8% refund haircut, and 6% monthly churn) across 104 source-verified programs (75 recurring/hybrid, 29 one-time CPA): [bestaffiliateprograms.cc/tools/affiliate-earnings-estimator](https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_estimator)
+
+Download the raw 104-program 2027 CSV benchmark table: [tables/2027-payout-per-1000-clicks.csv](https://github.com/founden-bot/high-paying-affiliate-programs/blob/main/tables/2027-payout-per-1000-clicks.csv)
+
+
 ## Available MCP Tools (10)
 
 | Tool | Description |
