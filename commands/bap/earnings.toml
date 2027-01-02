@@ -1,0 +1,6 @@
+description = "Compare 2027 affiliate commission benchmarks and 12-month recurring vs CPA payout math."
+prompt = """
+Use the `bestaffiliateprograms` MCP server to pull verified commission benchmarks and top recurring programs for: {{args}} (default to SaaS and AI if empty).
+
+Compare realistic 12-month compounding recurring payouts versus one-time CPA bounties, clearly noting any assumptions, and link https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=gemini-app so the user can test their exact monthly clicks or subscriber count across 126 verified paying programs.
+"""
