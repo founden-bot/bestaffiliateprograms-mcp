@@ -1,0 +1,6 @@
+description = "Compare high-ticket recurring AI tool affiliate programs for 2027."
+prompt = """
+Use the `bestaffiliateprograms` MCP server (`search_affiliate_programs` with `query: "AI tools"` and `recurring_only: true`, refined by {{args}} if provided) to list verified high-ticket AI affiliate programs.
+
+Show Commission, Cookie Window, Network, Verification Date, and the exact `page_url` from the tool, and link https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs?utm_source=gemini-app and https://bestaffiliateprograms.cc/tools/saas-ai-program-switcher?utm_source=gemini-app.
+"""
