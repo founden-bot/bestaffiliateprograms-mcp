@@ -1,8 +1,8 @@
-# BestAffiliatePrograms.cc Remote MCP Server (v1.6.0)
+# BestAffiliatePrograms.cc Remote MCP Server (v1.8.0)
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/founden-bot/bestaffiliateprograms-mcp)
 
-Live, open, unauthenticated remote Model Context Protocol (MCP) server with two sides. For publishers and creators: query **4,300+ affiliate programs**, 3,400+ of them confirmed on the program's own page, compare recurring SaaS commission benchmarks, project 12-month affiliate earnings and build a stack of programs for a niche. For anyone with a product to sell: find **publishers who could promote it**, with the page that shows the fit, a public way to reach them where there is one, and a first line for your email.
+Live, open, unauthenticated remote Model Context Protocol (MCP) server with two sides. For publishers and creators: query **6,768+ affiliate programs**, 3,400+ of them confirmed on the program's own page, compare recurring SaaS commission benchmarks, project 12-month affiliate earnings and build a stack of programs for a niche. For anyone with a product to sell: find **publishers who could promote it**, with the page that shows the fit, a public way to reach them where there is one, and a first line for your email.
 
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://bestaffiliateprograms.cc/v1/mcp` (alias: `https://bestaffiliateprograms.cc/api/mcp`)
 - **Discovery Manifest:** `https://bestaffiliateprograms.cc/.well-known/mcp.json`
@@ -19,9 +19,9 @@ Live, open, unauthenticated remote Model Context Protocol (MCP) server with two 
   - [Open 2027 Commission Dataset (17 Cited Tables)](https://github.com/founden-bot/high-paying-affiliate-programs)
   - [Hugging Face Dataset Mirror](https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs)
 
-## Interactive Affiliate Earnings Estimator (119 Verified Programs)
+## Interactive Affiliate Earnings Estimator (126 Verified Programs)
 
-Compare realistic 12-month payout per 1,000 clicks (modeling 2% click-to-paid conversion, 8% refund haircut, and 6% monthly churn) across 119 source-verified programs (90 recurring/hybrid, 29 one-time CPA): [bestaffiliateprograms.cc/tools/affiliate-earnings-estimator](https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_estimator)
+Compare realistic 12-month payout per 1,000 clicks (modeling 2% click-to-paid conversion, 8% refund haircut, and 6% monthly churn) across 126 source-verified programs (97 recurring/hybrid, 29 one-time CPA): [bestaffiliateprograms.cc/tools/affiliate-earnings-estimator](https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_estimator)
 
 Download the raw 119-program 2027 CSV benchmark table: [tables/2027-payout-per-1000-clicks.csv](https://github.com/founden-bot/high-paying-affiliate-programs/blob/main/tables/2027-payout-per-1000-clicks.csv)
 
@@ -31,7 +31,7 @@ Download the raw 119-program 2027 CSV benchmark table: [tables/2027-payout-per-1
 | Tool | Description |
 | --- | --- |
 | `find_publishers` | Find publishers, newsletters, podcasts and channels that already write for your customers and could promote your product. Give a name and website, or the slug of a listed program. Three come free. For the others it found, the answer gives the count, the price and a page. No affiliate program is needed to ask. |
-| `search_affiliate_programs` | Filter 4,300+ affiliate programs by keyword, category, recurring commission, minimum percentage, cookie window, and affiliate network. |
+| `search_affiliate_programs` | Filter 6,768+ affiliate programs by keyword, category, recurring commission, minimum percentage, cookie window, and affiliate network. |
 | `get_affiliate_program` | Retrieve commission structure and whether it was confirmed on the program's own page, cookie duration, payout frequency, tracking network, and official directory URL for a program slug. |
 | `list_categories` | List all 20 directory categories with program counts, recurring share, and direct category URLs. |
 | `list_networks` | List affiliate networks and tracking platforms indexed in the directory with program counts. |
@@ -40,6 +40,21 @@ Download the raw 119-program 2027 CSV benchmark table: [tables/2027-payout-per-1
 | `get_commission_benchmarks` | Return category-level 2027 commission medians, recurring percentages, cookie duration medians, and top-paying verified examples. |
 | `calculate_affiliate_commission_ltv` | Project 12-month compounding recurring affiliate LTV from traffic, niche, CTR, conversion rate, and churn across 44+ high-CPA and recurring programs. |
 | `match_affiliate_programs` | Match a publisher niche, audience, channel (`seo-blog`, `newsletter`, `youtube`, `social`, `agency`), and payout preference to the Top-5 verified paying programs. |
+
+
+## Install in Gemini CLI (1 Command, Keyless)
+
+Install BestAffiliatePrograms.cc directly as a Gemini CLI extension (`gemini-extension.json` + `/bap:*` slash commands wired to `https://bestaffiliateprograms.cc/v1/mcp/gemini`):
+
+```bash
+gemini extensions install https://github.com/founden-bot/bestaffiliateprograms-mcp
+```
+
+Included Gemini CLI slash commands:
+- `/bap:recurring-saas [niche]` to rank verified recurring B2B SaaS programs (20% to 60% recurring)
+- `/bap:newsletter-stack [topic]` to build a 2027 newsletter & creator monetization stack
+- `/bap:ai-programs [subniche]` to compare high-ticket AI tool affiliate programs
+- `/bap:earnings [niche]` to compare 12-month compounding recurring payouts vs one-time CPA bounties
 
 ## Quick Connect
 
@@ -111,7 +126,7 @@ Creator blogs, newsletters, and developer docs can embed our live interactive Sa
 
 ## Q1 2027 Highest-EPC Direct-Pay Programs
 
-Verified 2027 direct-pay commissions and cookie windows from BestAffiliatePrograms.cc (6,600+ programs):
+Verified 2027 direct-pay commissions and cookie windows from BestAffiliatePrograms.cc (6,768+ programs):
 
 - **B2B SaaS & HR:** [Rippling ($600 SQL + $1,000 deal)](https://bestaffiliateprograms.cc/programs/rippling), [Deel ($500 SQL + $1,000 paid)](https://bestaffiliateprograms.cc/programs/deel), [FreshBooks ($10/trial + $200/plan)](https://bestaffiliateprograms.cc/programs/freshbooks), [SE Ranking (30% lifetime)](https://bestaffiliateprograms.cc/programs/se-ranking) ([full B2B SaaS hub](https://bestaffiliateprograms.cc/best/recurring-b2b-saas))
 - **Newsletters & Email:** [Systeme.io (60% lifetime)](https://bestaffiliateprograms.cc/programs/systeme-io), [beehiiv (50% to 60% for 12m)](https://bestaffiliateprograms.cc/programs/beehiiv), [Kit (50% for 12m)](https://bestaffiliateprograms.cc/programs/convertkit), [ActiveCampaign (30% for 12m)](https://bestaffiliateprograms.cc/programs/activecampaign) ([full Email hub](https://bestaffiliateprograms.cc/best/email-marketing))
