@@ -1,0 +1,6 @@
+description = "Find top verified recurring B2B SaaS affiliate programs (20% to 60% recurring)."
+prompt = """
+Use the `bestaffiliateprograms` MCP server (`search_affiliate_programs` with `recurring_only: true` and `category: "saas"`) to find the highest-value verified recurring B2B SaaS affiliate programs for: {{args}} (default to general B2B SaaS blogs, newsletters, and agencies if empty).
+
+Present a clean markdown comparison table with Program, Verified Commission, Cookie Window, Network, Estimated Value/Referral, and the exact `page_url` returned by the tool. Also link https://bestaffiliateprograms.cc/best/recurring-b2b-saas?utm_source=gemini-app and https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=gemini-app for 12-month payout modeling per 1,000 clicks.
+"""
