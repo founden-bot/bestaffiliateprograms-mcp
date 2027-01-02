@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cc.bestaffiliateprograms/directory",
   "title": "BestAffiliatePrograms.cc",
-  "description": "Find affiliate programs to join, or publishers who could promote your own product. Free, no key.",
-  "version": "1.6.0",
+  "description": "Search 6,768+ verified affiliate programs, compare 2027 recurring SaaS/AI/creator payouts, or find competitor-mention publishers for your product. Free, no key.",
+  "version": "1.8.0",
   "websiteUrl": "https://bestaffiliateprograms.cc/assistants?utm_source=mcp_registry&utm_medium=listing&utm_campaign=directory",
   "repository": {
     "url": "https://github.com/founden-bot/bestaffiliateprograms-mcp",
