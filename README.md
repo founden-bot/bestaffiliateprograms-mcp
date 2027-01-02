@@ -5,7 +5,7 @@
 Live, open, unauthenticated remote Model Context Protocol (MCP) server with two sides. For publishers and creators: query **6,768+ affiliate programs**, 3,400+ of them confirmed on the program's own page, compare recurring SaaS commission benchmarks, project 12-month affiliate earnings and build a stack of programs for a niche. For anyone with a product to sell: find **publishers who could promote it**, with the page that shows the fit, a public way to reach them where there is one, and a first line for your email.
 
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://bestaffiliateprograms.cc/v1/mcp` (alias: `https://bestaffiliateprograms.cc/api/mcp`)
-- **Discovery Manifest:** `https://bestaffiliateprograms.cc/.well-known/mcp.json`
+- **Discovery Manifests:** `https://bestaffiliateprograms.cc/.well-known/mcp.json`, `https://bestaffiliateprograms.cc/.well-known/mcp/server-card.json`, `https://bestaffiliateprograms.cc/.well-known/ai-catalog.json`, `https://bestaffiliateprograms.cc/.well-known/agent-card.json`
 - **Full LLM Reference:** `https://bestaffiliateprograms.cc/llms-full.txt`
 - **Authentication:** None required (free, open, read-only public API)
 - **Web Tools:**
@@ -19,11 +19,21 @@ Live, open, unauthenticated remote Model Context Protocol (MCP) server with two 
   - [Open 2027 Commission Dataset (17 Cited Tables)](https://github.com/founden-bot/high-paying-affiliate-programs)
   - [Hugging Face Dataset Mirror](https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs)
 
-## Interactive Affiliate Earnings Estimator (126 Verified Programs)
+## Interactive Affiliate Earnings Estimator (144 Verified Programs)
 
-Compare realistic 12-month payout per 1,000 clicks (modeling 2% click-to-paid conversion, 8% refund haircut, and 6% monthly churn) across 126 source-verified programs (97 recurring/hybrid, 29 one-time CPA): [bestaffiliateprograms.cc/tools/affiliate-earnings-estimator](https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_estimator)
+Compare realistic 12-month payout per 1,000 clicks (modeling 2% click-to-paid conversion, 8% refund haircut, and 6% monthly churn) across **144 source-verified active paying programs** (108 recurring or hybrid, 36 one-time CPA): [bestaffiliateprograms.cc/tools/affiliate-earnings-estimator](https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_q1_pull)
 
-Download the raw 119-program 2027 CSV benchmark table: [tables/2027-payout-per-1000-clicks.csv](https://github.com/founden-bot/high-paying-affiliate-programs/blob/main/tables/2027-payout-per-1000-clicks.csv)
+| Vertical | Verified Programs | Recurring / CPA | Median M1 / 1k Clicks | Median 12m / 1k Clicks | Live Partner Table |
+|---|---:|---|---:|---:|---|
+| Affiliate Software | 9 | 9 / 0 | $328 | **$2,861** | [/affiliate-software](https://bestaffiliateprograms.cc/affiliate-software?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_q1_pull) |
+| SEO & Content | 12 | 11 / 1 | $237 | **$1,925** | [/best/creator-tools](https://bestaffiliateprograms.cc/best/creator-tools?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_q1_pull) |
+| Newsletter & Creator | 24 | 23 / 1 | $226 | **$1,519** | [/best/email-marketing](https://bestaffiliateprograms.cc/best/email-marketing?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_q1_pull) |
+| Finance & B2B | 23 | 5 / 18 | $550 | **$1,498** | [/best/crypto-fintech](https://bestaffiliateprograms.cc/best/crypto-fintech?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_q1_pull) |
+| Recurring B2B SaaS | 32 | 29 / 3 | $182 | **$1,389** | [/best/recurring-b2b-saas](https://bestaffiliateprograms.cc/best/recurring-b2b-saas?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_q1_pull) |
+| AI & Video Tools | 26 | 26 / 0 | $160 | **$1,326** | [/best/high-ticket-ai-affiliate-programs](https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_q1_pull) |
+| Web Hosting & WP | 12 | 4 / 8 | $1,172 | **$1,172** | [/best/web-hosting-cpa](https://bestaffiliateprograms.cc/best/web-hosting-cpa?utm_source=github&utm_medium=mcp-repo&utm_campaign=jan2027_q1_pull) |
+
+Download the full 144-program Q1 2027 CSV: [data/q1-2027-recurring-payout-per-1k-clicks.csv](https://github.com/founden-bot/high-paying-affiliate-programs/blob/main/data/q1-2027-recurring-payout-per-1k-clicks.csv) | [Hugging Face Dataset](https://huggingface.co/datasets/bestaffiliateprograms/2027-recurring-saas-ai-affiliate-benchmarks) | [OpenML #48802](https://www.openml.org/d/48802) | [RPubs Interactive Report](https://rpubs.com/bestaffiliate/q1-2027-affiliate-payouts)
 
 
 ## Available MCP Tools (10)
