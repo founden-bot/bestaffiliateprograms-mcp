@@ -1,0 +1,12 @@
+{
+  "name": "bestaffiliateprograms",
+  "version": "1.8.0",
+  "description": "Search 6,768+ verified affiliate programs, compare 2027 recurring B2B SaaS, AI, and newsletter commission benchmarks, and project 12-month payouts per 1,000 clicks directly in Gemini CLI (keyless remote MCP).",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "bestaffiliateprograms": {
+      "description": "BestAffiliatePrograms.cc verified affiliate program directory (6,768+ programs, recurring SaaS/AI/creator benchmarks, keyless read-only Streamable HTTP MCP)",
+      "httpUrl": "https://bestaffiliateprograms.cc/v1/mcp/gemini"
+    }
+  }
+}
